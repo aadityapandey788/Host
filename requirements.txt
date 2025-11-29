@@ -1,1 +1,6 @@
 pyTelegramBotAPI
+psutil
+requests
+colorama
+urllib3
+pycryptodome
