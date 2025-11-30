@@ -1,6 +1,11 @@
 pyTelegramBotAPI
+Flask
 psutil
 requests
-colorama
 urllib3
+colorama
 pycryptodome
+protobuf
+aiohttp
+pytz
+httpx
