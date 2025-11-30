@@ -43,7 +43,7 @@ def keep_alive():
 # --- End Flask Keep Alive ---
 
 # --- Configuration ---
-TOKEN = '7294676401:AAEBv_zUZ5S6UDUERQzMyWpO9TDwuf4ACbE' # Replace with your actual token
+TOKEN = '7294676401:AAGby7W1XOoRo4RDeHU8Q4Ag9tPnZ0OtAW0' # Replace with your actual token
 OWNER_ID = 8455135911 # Replace with your Owner ID
 ADMIN_ID = 8455135911 # Replace with your Admin ID (can be same as Owner)
 YOUR_USERNAME = '@Elite_shot10000' # Replace with your Telegram username (without the @)
